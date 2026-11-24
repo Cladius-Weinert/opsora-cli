@@ -451,7 +451,7 @@ class Broadcaster:
 
             proc = subprocess.run(
                 ["gh", "release", "create", tag, "--title", title,
-                 "--notes", content.text[:500], "--repo", "opsora/opsora-cli"],
+                 "--notes", content.text[:500], "--repo", "Cladius-Weinert/opsora-cli"],
                 capture_output=True, text=True, timeout=30,
             )
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Opsora CLI Installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/opsora/opsora-cli/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/Cladius-Weinert/opsora-cli/main/install.sh | bash
 #
 # This script installs Opsora CLI and its dependencies.
 set -euo pipefail
@@ -74,7 +74,7 @@ if [ -d "$INSTALL_DIR/repo" ]; then
     git pull --ff-only origin main 2>/dev/null || warn "Git pull failed, using existing files"
 else
     info "Cloning Opsora CLI..."
-    git clone --depth 1 https://github.com/opsora/opsora-cli.git "$INSTALL_DIR/repo"
+    git clone --depth 1 https://github.com/Cladius-Weinert/opsora-cli.git "$INSTALL_DIR/repo"
 fi
 
 # Install Python package
@@ -109,7 +109,7 @@ elif [ -f "$HOME/.opsora/repo/opsora_cmd/opsora_v2.py" ]; then
     exec python3 "$HOME/.opsora/repo/opsora_cmd/opsora_v2.py" "$@"
 else
     echo "Error: Opsora CLI not found. Reinstall with:"
-    echo "  curl -fsSL https://raw.githubusercontent.com/opsora/opsora-cli/main/install.sh | bash"
+    echo "  curl -fsSL https://raw.githubusercontent.com/Cladius-Weinert/opsora-cli/main/install.sh | bash"
     exit 1
 fi
 LAUNCHER
@@ -126,7 +126,7 @@ if [ ! -f "$ENV_FILE" ]; then
     cat > "$ENV_FILE" << 'ENVCONFIG'
 # Opsora CLI — Provider Configuration
 # Add your API keys below. At least one provider is required.
-# Docs: https://github.com/opsora/opsora-cli#configure-providers
+# Docs: https://github.com/Cladius-Weinert/opsora-cli#configure-providers
 
 # NVIDIA NIM (https://build.nvidia.com)
 # NVIDIA_API_KEY=your-key-here
@@ -185,5 +185,5 @@ echo -e "    1. Add API keys to ${BOLD}~/.opsora_env${NC}"
 echo -e "    2. Reload your shell:  ${BOLD}source $SHELL_RC${NC}"
 echo -e "    3. Run:                ${BOLD}opsora${NC}"
 echo ""
-echo -e "  ${CYAN}Docs:${NC} https://github.com/opsora/opsora-cli"
+echo -e "  ${CYAN}Docs:${NC} https://github.com/Cladius-Weinert/opsora-cli"
 echo ""

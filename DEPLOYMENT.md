@@ -364,7 +364,7 @@ sudo -u opsora bash << 'EOF'
 cd ~
 
 # Clone repo
-git clone https://github.com/opsora/opsora-cli.git
+git clone https://github.com/Cladius-Weinert/opsora-cli.git
 cd opsora-cli
 
 # Create virtual environment
@@ -415,10 +415,10 @@ After=network.target
 [Service]
 Type=simple
 User=opsora
-WorkingDirectory=/home/opsora/opsora-cli
-Environment=PATH=/home/opsora/opsora-cli/venv/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=/home/Cladius-Weinert/opsora-cli
+Environment=PATH=/home/Cladius-Weinert/opsora-cli/venv/bin:/usr/local/bin:/usr/bin:/bin
 EnvironmentFile=/home/opsora/.opsora_env
-ExecStart=/home/opsora/opsora-cli/venv/bin/opsora --daemon
+ExecStart=/home/Cladius-Weinert/opsora-cli/venv/bin/opsora --daemon
 Restart=on-failure
 RestartSec=10
 StandardOutput=journal
@@ -550,7 +550,7 @@ spec:
     spec:
       containers:
         - name: opsora
-          image: ghcr.io/opsora/opsora-cli:latest
+          image: ghcr.io/cladius-weinert/opsora-cli:latest
           imagePullPolicy: Always
           envFrom:
             - configMapRef:

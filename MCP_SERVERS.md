@@ -163,8 +163,8 @@ npm install -g @modelcontextprotocol/server-github
 #### Usage in Opsora
 
 ```
-> Buat issue di repo opsora/opsora-cli: "Bug: auto-routing tidak work untuk vision"
-🔧 mcp__github__create_issue (owner=opsora, repo=opsora-cli, title="Bug: auto-routing tidak work untuk vision", body="...")
+> Buat issue di repo Cladius-Weinert/opsora-cli: "Bug: auto-routing tidak work untuk vision"
+🔧 mcp__github__create_issue (owner=Cladius-Weinert, repo=opsora-cli, title="Bug: auto-routing tidak work untuk vision", body="...")
 ✓ Issue created: #1234
 ```
 

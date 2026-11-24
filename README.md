@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/opsora/opsora-cli/main/docs/opsora-logo.png" alt="Opsora" width="200" />
+  <img src="https://raw.githubusercontent.com/Cladius-Weinert/opsora-cli/main/docs/opsora-logo.png" alt="Opsora" width="200" />
 </p>
 
 <h1 align="center">Opsora CLI</h1>
@@ -19,7 +19,7 @@
   <a href="#instalasi"><img src="https://img.shields.io/badge/pip-install-blue" alt="pip" /></a>
   <img src="https://img.shields.io/badge/providers-7-orange" alt="Providers" />
   <img src="https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Platform" />
-  <a href="https://github.com/opsora/opsora-cli/stargazers"><img src="https://img.shields.io/github/stars/opsora/opsora-cli?style=social" alt="Stars" /></a>
+  <a href="https://github.com/Cladius-Weinert/opsora-cli/stargazers"><img src="https://img.shields.io/github/stars/Cladius-Weinert/opsora-cli?style=social" alt="Stars" /></a>
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@ Sebagian besar alat AI coding mengunci Anda ke satu provider. Opsora terhubung k
 ### One-line Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/opsora/opsora-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Cladius-Weinert/opsora-cli/main/install.sh | bash
 ```
 
 ### Install dengan pip
@@ -74,7 +74,7 @@ opsora
 ```bash
 docker run -it --rm \
   -v ~/.opsora_env:/root/.opsora_env:ro \
-  ghcr.io/opsora/opsora-cli:latest
+  ghcr.io/cladius-weinert/opsora-cli:latest
 ```
 
 ### Claude Code + NVIDIA (Termux / Android)
@@ -93,7 +93,7 @@ Lihat [`claude-code-termux/README.md`](claude-code-termux/README.md) untuk model
 ### Dari Source
 
 ```bash
-git clone https://github.com/opsora/opsora-cli.git
+git clone https://github.com/Cladius-Weinert/opsora-cli.git
 cd opsora-cli
 pip install -e .
 opsora
@@ -369,7 +369,7 @@ Kami welcome contributions! Lihat [CONTRIBUTING.md](CONTRIBUTING.md) untuk guide
 ### Development Setup
 
 ```bash
-git clone https://github.com/opsora/opsora-cli.git
+git clone https://github.com/Cladius-Weinert/opsora-cli.git
 cd opsora-cli
 pip install -e ".[dev]"
 ```
@@ -444,7 +444,7 @@ Graphify adalah tool knowledge graph lokal yang mengindeks file project Anda ke 
 
 ## 🔗 Links
 
-- **GitHub:** https://github.com/opsora/opsora-cli
+- **GitHub:** https://github.com/Cladius-Weinert/opsora-cli
 - **Documentation:** https://docs.opsora.dev
 - **Discord:** https://discord.gg/opsora
 - **Twitter:** https://twitter.com/opsora_ai

@@ -9,7 +9,7 @@
 
 ### 1. Fork Repository
 
-Fork repository di GitHub: https://github.com/opsora/opsora-cli/fork
+Fork repository di GitHub: https://github.com/Cladius-Weinert/opsora-cli/fork
 
 ### 2. Clone Fork Anda
 
@@ -527,7 +527,7 @@ Kontributor akan ditambahkan ke:
 ## 📞 Getting Help
 
 - **Discord:** https://discord.gg/opsora
-- **GitHub Discussions:** https://github.com/opsora/opsora-cli/discussions
+- **GitHub Discussions:** https://github.com/Cladius-Weinert/opsora-cli/discussions
 - **Email:** hello@opsora.dev
 
 ---

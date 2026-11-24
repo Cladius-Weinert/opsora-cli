@@ -55,9 +55,9 @@ dev = [
 # yang memakai python lain (3.14) tanpa dependensi lengkap.
 
 [project.urls]
-Homepage = "https://github.com/opsora/opsora-cli"
-"Bug Reports" = "https://github.com/opsora/opsora-cli/issues"
-Documentation = "https://github.com/opsora/opsora-cli#readme"
+Homepage = "https://github.com/Cladius-Weinert/opsora-cli"
+"Bug Reports" = "https://github.com/Cladius-Weinert/opsora-cli/issues"
+Documentation = "https://github.com/Cladius-Weinert/opsora-cli#readme"
 
 [tool.setuptools]
 packages = ["opsora_cmd"]

@@ -83,7 +83,7 @@ mcp__{server_name}__{tool_name}
       }
     },
     "opsora-api": {
-      "url": "https://api.opsora.ai/mcp",
+      "url": "https://api.useopsora.com/mcp",
       "env": {
         "OPSORA_API_TOKEN": "ops_sk_xxxxxxxxxxxx"
       }
@@ -314,7 +314,7 @@ npm install -g @modelcontextprotocol/server-brave-search
 ```json
 {
   "opsora-api": {
-    "url": "https://api.opsora.ai/mcp",
+    "url": "https://api.useopsora.com/mcp",
     "env": {
       "OPSORA_API_TOKEN": "ops_sk_xxxxxxxxxxxx"
     }

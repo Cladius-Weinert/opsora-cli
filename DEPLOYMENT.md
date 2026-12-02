@@ -415,10 +415,10 @@ After=network.target
 [Service]
 Type=simple
 User=opsora
-WorkingDirectory=/home/Cladius-Weinert/opsora-cli
-Environment=PATH=/home/Cladius-Weinert/opsora-cli/venv/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=/home/opsora/opsora-cli
+Environment=PATH=/home/opsora/opsora-cli/venv/bin:/usr/local/bin:/usr/bin:/bin
 EnvironmentFile=/home/opsora/.opsora_env
-ExecStart=/home/Cladius-Weinert/opsora-cli/venv/bin/opsora --daemon
+ExecStart=/home/opsora/opsora-cli/venv/bin/opsora --daemon
 Restart=on-failure
 RestartSec=10
 StandardOutput=journal
@@ -445,7 +445,7 @@ sudo journalctl -u opsora -f
 # /etc/nginx/sites-available/opsora-api
 server {
     listen 80;
-    server_name api.opsora.yourdomain.com;
+    server_name api.useopsora.com;
 
     location / {
         proxy_pass http://127.0.0.1:8080;

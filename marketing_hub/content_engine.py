@@ -659,6 +659,9 @@ Include relevant hashtags.
         Returns:
             Generated PostContent
         """
+        from opsora_cmd.opsora_routing import route
+        from opsora_cmd.opsora_v2 import get_alibaba_client, get_nvidia_client
+
         provider, model = route(
             f"Generate marketing content: {prompt}",
             required_capability="creative",

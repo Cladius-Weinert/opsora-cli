@@ -369,7 +369,7 @@ class TestModelCosts:
         assert "qwen-turbo" in costs
         assert "qwen-max" in costs
         assert "qwen3-coder-flash" in costs
-        assert "meta/llama-3.1-70b-instruct" in costs
+        assert "meta/llama-3.2-90b-vision-instruct" in costs
 
     def test_costs_format(self):
         for model, (input_cost, output_cost) in opsora_routing._DEFAULT_COSTS.items():

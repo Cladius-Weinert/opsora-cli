@@ -1,4 +1,5 @@
 """Comprehensive tests for opsora_v2.py core functions."""
+import os
 import pytest
 import sys
 from pathlib import Path
@@ -464,10 +465,16 @@ class TestConstants:
     """Tests for module constants."""
 
     def test_workspace_root(self):
-        assert opsora_v2.WORKSPACE_ROOT == Path("/root")
+        expected = Path(
+            os.environ.get(
+                "OPSORA_WORKSPACE_ROOT",
+                str(Path.home()) if Path.home() != Path("/") else "/root",
+            )
+        )
+        assert opsora_v2.WORKSPACE_ROOT == expected
 
     def test_opsora_dir(self):
-        assert opsora_v2.OPSORA_DIR == Path("/root/.opsora")
+        assert opsora_v2.OPSORA_DIR == opsora_v2.WORKSPACE_ROOT / ".opsora"
 
     def test_default_max_tokens(self):
         assert opsora_v2.DEFAULT_MAX_TOKENS == 4096

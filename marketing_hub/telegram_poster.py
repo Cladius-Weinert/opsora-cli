@@ -9,7 +9,7 @@ import asyncio
 import logging
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Literal, Optional
 
 from telethon import TelegramClient, events
 from telethon.tl.types import (

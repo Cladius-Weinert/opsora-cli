@@ -1014,7 +1014,7 @@ __all__ = [
     "cycle_approval_mode", "needs_approval", "prompt_approval", "get_approval_mode",
     "set_approval_hook", "get_approval_hook",
     "StatusBar", "stream_markdown", "render_tool_call", "render_file_tree",
-    "render_file_edit", "render_help", "print_welcome", "print_welcome_banner",
+    "render_file_edit", "render_help", "print_welcome", "_print_welcome_banner",
     "codex_prompt", "toggle_verbose", "is_verbose", "apply_theme", "get_theme_names",
     "get_current_theme", "set_theme_colors", "THEMES", "_c", "_COLORS",
     "get_provider_health", "_gradient_steps",
